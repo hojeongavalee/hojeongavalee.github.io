@@ -37,14 +37,13 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 .hero{padding-top:20px;padding-bottom:16px}
 .stmt{margin:8px 32px 0;padding:20px 32px;min-height:0;background:var(--accent);color:#FFFFFF;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:32px;align-items:end}
 .stmt .fish{grid-column:1 / 6;grid-row:1 / 3;align-self:end;margin:0;font-size:12px;color:#D4E4DC}
-.stmt .fish::before{content:"";display:block;width:56px;height:56px;margin-bottom:12px;background:url("data:image/png;base64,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") no-repeat left bottom/contain}
 @media (hover:none){.stmt .fish{display:none}}
 .stmt .policy{grid-row:2;grid-column:6 / 13;margin:10px 0 0;font-size:15px;line-height:1.45;color:#D4E4DC;max-width:46em}
 .stmt .lede{grid-row:1;grid-column:6 / 13;max-width:none;margin:0;font-size:clamp(19px,1.9vw,24px);line-height:1.18}
 h1{margin:0;font-size:clamp(44px,6vw,84px);line-height:.9;font-weight:600;letter-spacing:-.045em}
 .hero h1{display:block}
 .hero .fn{display:inline-block}
-.hero .ln{display:inline}
+.hero .ln{display:block;text-align:right}
 .lw{display:inline-block;text-align:left}
 .ov{display:block;font-size:clamp(18px,1.8vw,24px);line-height:1;font-weight:500;letter-spacing:-.01em;color:var(--muted);margin:0 0 -.1em .06em}
 .info .ava{margin-top:8px;font-size:14px;color:var(--muted)}
@@ -64,8 +63,8 @@ h1{margin:0;font-size:clamp(44px,6vw,84px);line-height:.9;font-weight:600;letter
 .top .links a:hover{color:var(--ink);opacity:1}
 .pair{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px}
 .pair>div{min-width:0}
-.wlist{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:18px;font-size:15px;line-height:1.4}
-.wlist .m{display:block;font-size:13px;color:var(--muted);margin-top:4px;opacity:.85}
+.wlist{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.4}
+.wlist .m{display:block;font-size:13.5px;color:var(--muted);margin-top:3px}
 @media (max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}}
 .stack{display:flex;flex-direction:column;gap:10px;max-width:60ch}
 .lead-m{margin:0 0 12px!important;font-size:14px;color:var(--muted)}
@@ -109,7 +108,7 @@ footer{margin:0 32px;padding:20px 0 40px;border-top:1px solid var(--rule);font-s
 .ex-h .m{margin:4px 0 0;font-size:14px;color:var(--muted)}
 .ex .inst{margin:0}
 .ex .inst.sq{max-width:640px}
- .seq{margin:0 20px;padding-bottom:72px;display:flex;flex-direction:column;gap:44px} .seq figure.p{width:78%} .seq figure.p.r{align-self:flex-end} .stmt{display:block;margin:12px 20px 0;padding:22px 20px;min-height:0} .stmt .lede{font-size:20px;line-height:1.22} .stmt .policy{font-size:14px}
+ .seq{margin:0 20px;padding-bottom:72px;display:flex;flex-direction:column;gap:44px} .seq figure.p{width:78%} .seq figure.p.r{align-self:flex-end} .stmt{display:block;margin:12px 20px 0;padding:22px 20px;min-height:0}
 }
 </style>
 </head>

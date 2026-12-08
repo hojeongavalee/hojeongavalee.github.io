@@ -59,6 +59,10 @@ h1{margin:0;font-size:clamp(44px,6vw,84px);line-height:.9;font-weight:600;letter
 .info p{margin:0}
 .mi{color:var(--muted);font-size:14px}
 .info .m,.list .m{display:block;font-size:14px;font-weight:400;letter-spacing:0;color:var(--muted);margin-top:4px}
+.phlink{display:block;max-width:220px;color:var(--link);text-decoration:none}
+.phlink img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:8px;background:#EDEDED}
+.phlink span{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.phlink:hover{opacity:.8}
 .top .links{display:flex;gap:20px}
 .top .links a:hover{color:var(--ink);opacity:1}
 .pair{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px}
@@ -150,7 +154,7 @@ footer{margin:0 32px;padding:20px 0 40px;border-top:1px solid var(--rule);font-s
 <h2 class="lab gap">Contact</h2>
 <p><a href="mailto:Hojeong.Lee@edu.ruhr-uni-bochum.de" style="word-break:break-all">Hojeong.Lee@edu.ruhr-uni-bochum.de</a></p>
 <h2 class="lab gap">Off the page</h2>
-<p><a href="#photography">Photography</a></p>
+<a class="phlink" href="#photography"><img src="images/img-09.jpg" width="1600" height="1067" alt="" loading="lazy" decoding="async"><span>Photography &rarr;</span></a>
 </div>
 </div>
 <footer>Last updated: December 2026</footer>

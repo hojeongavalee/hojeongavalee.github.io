@@ -115,49 +115,75 @@ footer{margin:0 32px;padding:20px 0 40px;border-top:1px solid var(--rule);font-s
  .seq{margin:0 20px;padding-bottom:72px;display:flex;flex-direction:column;gap:44px} .seq figure.p{width:78%} .seq figure.p.r{align-self:flex-end} .stmt{display:block;margin:12px 20px 0;padding:22px 20px;min-height:0}
 }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style id="v2">
+:root{--bg:#data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEgklEQVR4nOxXa0ikVRh+v7k4N++UE1HS6oiaof1Kli5eWo3RpBVGRA0LL4gECYqXIlppCVEUSdBMUUExDIVwAkURzMUMRIcFa5lUArFwZ3VZLzM699nnDAij6Djj58r+2Ac+vjPnvN95n/O+z3nPGRFdE2Qy2esSiSSatR0Ox8ODgwM9a4voGhAUFPSSVCp9EB8f79jc3JSbTKZ7IHCLjQmIB+Ry+avsuchOoVB0ZWdni2dnZ0M4jnNZrdbB47FLEwgNDb2LkP4fEBDwH9p3zrMLCQnJFAqFt9va2iRTU1NkNBrtu7u7v/AiAIefYyXftLa2Eh40uUb0FZ9hitTLhlpaWsTh4eHU19dns9vtv8P2ZmBgYDwz8FcDorCwMDUc9lZXV1NJSYm7c2tri9rb2/sw9gSYRJed9UdERNxNTEwMKiwsJKfTSXNzc2KXy5WF77MQvW1EQ+lTBFiewfo7TPgIP7XFxcWi2NhYOjw8JAiK4uLiqKioiC1Gy2xg+y1ElwJnX/b09MjYHAKBgLa3t1nECCmxIhJqdLuE3hwjf+kQUCs++Ant90tLS+W9vb2Ul5dHjY2NlJyczHJKHR0d1N/fT/n5+cyRTK/XfyAWi0tiYmKEEByZzWaKioqiwcFBqq2thW975t7e3p/MB3eWY4TyU0x0B2FTIYTWsrKyAOYUYSNfwKJSUVFBi4uLjp2dHWFOTg5lZGRQVVWVE84/3t/fnzy2PU1AivD9jPdtrMZRWVkpSkpKosvCZrORSqWi9PR00mq1TAd/YAd8iCHLsc0JDcC5GqvMmZ+f57q7u3k5Z5iZmSEUHBofH6f6+nqW+5uI7i1PmxMEoM6PUlNTKSEhga4Co6Oj7ndzczPV1dVRSkqKA8JUn0sAg/q1tTU7XRF0Oh01NDRQeXm5+/fq6qoDr388bU5oAIp/Bc/faWlpioGBAQmKCF0FNjY2qKamxoLUGiHQN7FzHp1JgAFOX8O+n4Rg3oqOjjZCjIrc3FwObfIHiCZNT08T6oAZZ4AU6b2P7Zidata:image/png;base64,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F4F3;--ink:#18202B;--muted:#5A6472;--rule:#CFD6D4;--accent:#1F5E4A;--link:#1F5E4A;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161C;--ink:#E6E9EE;--muted:#9BA4B0;--rule:#2B323C;--accent:#86CDAA;--link:#86CDAA;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161C;--ink:#E6E9EE;--muted:#9BA4B0;--rule:#2B323C;--accent:#86CDAA;--link:#86CDAA;color-scheme:dark}
+body{font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;background:var(--bg);color:var(--ink)}
+h1,h2,.ph-title{font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:600}
+#home.v2{max-width:1080px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-right,0px)) 56px max(20px,env(safe-area-inset-left,0px))}
+#home .nv{display:flex;justify-content:flex-end;gap:24px;font-size:15px}
+#home .nv a{color:var(--ink);text-decoration:none}
+#home .nv a:hover{color:var(--link);opacity:1}
+#home .hd{margin-top:min(14vh,120px);max-width:40em}
+#home .nm{margin:0 0 32px;font-size:clamp(46px,7vw,92px);line-height:1;font-weight:600;letter-spacing:-.04em;color:var(--ink);cursor:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEgklEQVR4nOxXa0ikVRh+v7k4N++UE1HS6oiaof1Kli5eWo3RpBVGRA0LL4gECYqXIlppCVEUSdBMUUExDIVwAkURzMUMRIcFa5lUArFwZ3VZLzM699nnDAij6Djj58r+2Ac+vjPnvN95n/O+z3nPGRFdE2Qy2esSiSSatR0Ox8ODgwM9a4voGhAUFPSSVCp9EB8f79jc3JSbTKZ7IHCLjQmIB+Ry+avsuchOoVB0ZWdni2dnZ0M4jnNZrdbB47FLEwgNDb2LkP4fEBDwH9p3zrMLCQnJFAqFt9va2iRTU1NkNBrtu7u7v/AiAIefYyXftLa2Eh40uUb0FZ9hitTLhlpaWsTh4eHU19dns9vtv8P2ZmBgYDwz8FcDorCwMDUc9lZXV1NJSYm7c2tri9rb2/sw9gSYRJed9UdERNxNTEwMKiwsJKfTSXNzc2KXy5WF77MQvW1EQ+lTBFiewfo7TPgIP7XFxcWi2NhYOjw8JAiK4uLiqKioiC1Gy2xg+y1ElwJnX/b09MjYHAKBgLa3t1nECCmxIhJqdLuE3hwjf+kQUCs++Ant90tLS+W9vb2Ul5dHjY2NlJyczHJKHR0d1N/fT/n5+cyRTK/XfyAWi0tiYmKEEByZzWaKioqiwcFBqq2thW975t7e3p/MB3eWY4TyU0x0B2FTIYTWsrKyAOYUYSNfwKJSUVFBi4uLjp2dHWFOTg5lZGRQVVWVE84/3t/fnzy2PU1AivD9jPdtrMZRWVkpSkpKosvCZrORSqWi9PR00mq1TAd/YAd8iCHLsc0JDcC5GqvMmZ+f57q7u3k5Z5iZmSEUHBofH6f6+nqW+5uI7i1PmxMEoM6PUlNTKSEhga4Co6Oj7ndzczPV1dVRSkqKA8JUn0sAg/q1tTU7XRF0Oh01NDRQeXm5+/fq6qoDr388bU5oAIp/Bc/faWlpioGBAQmKCF0FNjY2qKamxoLUGiHQN7FzHp1JgAFOX8O+n4Rg3oqOjjZCjIrc3FwObfIHiCZNT08T6oAZZ4AU6b2P7Zidata:image/png;base64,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") 16 3,auto;cursor:-webkit-image-set(url("data:image/png;base64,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") 2x) 16 3,auto}
+#home .in{margin:0;font-size:clamp(20px,2vw,24px);line-height:1.45}
+#home .in2{margin:18px 0 0;color:var(--muted);max-width:36em}
+#home .cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;margin-top:88px}
+#home h2{margin:0 0 18px;font-size:20px;line-height:1.2;font-weight:600;letter-spacing:-.01em;color:var(--accent)}
+#home .sd h2+p{margin-top:0}
+#home .sd p{margin:0 0 30px;max-width:24em}
+#home .pp ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:22px}
+#home .pp .t{display:block;font-size:17px;line-height:1.4}
+#home .pp .c{display:block;margin-top:4px;font-size:14.5px;color:var(--muted)}
+#home a{color:var(--link);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+#home a.em{word-break:break-all}
+#home .ph{margin-top:88px;padding-top:40px;border-top:1px solid var(--rule)}
+#home .ph p{margin:0 0 22px}
+#home .strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;text-decoration:none}
+#home .strip img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--rule);filter:grayscale(1);transition:filter .3s}
+#home .strip:hover img,#home .strip:focus-visible img{filter:none}
+#home .up{margin:56px 0 0;font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){#home .strip img{transition:none}}
+@media (max-width:760px){#home .cols{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:64px}#home .hd{margin-top:56px}#home .strip{grid-template-columns:repeat(3,minmax(0,1fr))}#home .strip img:nth-child(n+4){display:none}#home .ph{margin-top:64px}}
+</style>
 </head>
 <body>
-<div id="home">
-<div class="top pad"><span>Moral &amp; Political Philosophy</span><nav class="links"><a href="https://www.linkedin.com/in/hojeongavalee" target="_blank" rel="noopener">LinkedIn</a><a href="cv.pdf" target="_blank" rel="noopener">CV</a></nav></div>
-<header class="hero pad">
-<h1><span class="fn">Hojeong</span> <span class="ln"><span class="lw">Lee</span></span></h1>
+<div id="home" class="v2">
+<nav class="nv"><a href="cv.pdf" target="_blank" rel="noopener">CV</a><a href="https://www.linkedin.com/in/hojeongavalee" target="_blank" rel="noopener">LinkedIn</a><a href="#photography">Photographs</a></nav>
+<header class="hd">
+<h1 class="nm" title="The torpedo fish is from Plato&rsquo;s Meno (80a).">Hojeong Lee</h1>
+<p class="in">I study moral and political philosophy at Ruhr University Bochum, where I&rsquo;m an MA student in Ethics &ndash; Economics, Law and Politics. My work is about moral agency: how we judge, feel, and act, and what changes when AI enters the picture.</p>
+<p class="in2">Before Bochum, I studied philosophy at Yonsei University in Seoul (BA, 2024), with an exchange year at UC Santa Barbara. I&rsquo;d also like to bring these questions into policy, especially AI governance and human rights in the digital age.</p>
 </header>
-<div class="stmt"><p class="fish">The torpedo fish is from Plato’s Meno (80a).</p><p class="lede">My philosophical research centers on moral agency:<br>how we judge, feel, and act, and what changes when AI enters the picture.</p><p class="policy">My MA combines philosophy with political science, and I am also interested in bringing these questions into policy, especially AI governance and human rights in the digital age.</p></div>
-<div class="info pad">
-<div>
-<h2 class="lab">Now</h2>
-<p>MA student, Ethics – Economics, Law and Politics, Ruhr University Bochum</p>
-<h2 class="lab gap">Past</h2>
-<p>BA Philosophy<span class="m">Yonsei University, Seoul, 2019 – 2024 · GPA 4.13 / 4.5</span></p>
-<p style="margin-top:12px">Exchange year<span class="m">UC Santa Barbara, 2022 – 2023</span></p>
+<div class="cols">
+<section class="pp">
+<h2>Seminar papers</h2>
+<ol>
+<li><span class="t">Self-Deception in Human&ndash;AI Emotional Relations: What Does the Duty to Seek Truth Require Us to Know?</span><span class="c">Ethics of Large Language Models, 2026</span></li>
+<li><span class="t">The Past of the Future: Diff&eacute;rance, the Gift, and the Structure of Economic Uncertainty</span><span class="c">Economic Uncertainty and Risk: Phenomenology and Feminist Thought, 2026</span></li>
+<li><span class="t">Agency as Ground, Capacity as Criterion: The Structural Tension in Griffin&rsquo;s Theory of Human Rights</span><span class="c">Philosophical Theories of Human Rights, 2026</span></li>
+<li><span class="t">Is Intuition a Legitimate Ground for Moral Judgment? Redefining Intuition as Perception Against the Evolutionary Debunking Argument</span><span class="c">Introduction to Normative Ethics, 2026</span></li>
+</ol>
+</section>
+<section class="sd">
+<h2>Interests</h2>
+<p>Philosophy of action, moral responsibility, autonomy and AI, self-deception, human rights, and digital governance.</p>
+<h2>Languages</h2>
+<p>Korean (native), English (C1), German (B1, still learning).</p>
+<h2>Contact</h2>
+<p><a class="em" href="mailto:Hojeong.Lee@edu.ruhr-uni-bochum.de">Hojeong.Lee@edu.ruhr-uni-bochum.de</a></p>
+</section>
 </div>
-<div class="wide pair">
-<div>
-<h2 class="lab">Research interests</h2>
-<div class="stack">
-<p>Philosophy of action</p>
-<p>Moral responsibility</p>
-<p>Autonomy and AI</p>
-<p>Self-deception</p>
-<p>Human rights</p>
-<p>Digital governance</p>
-</div>
-</div>
-<div>
-<h2 class="lab">Seminar papers</h2>
-<ol class="wlist"><li>Self-Deception in Human–AI Emotional Relations: What Does the Duty to Seek Truth Require Us to Know?<span class="m">Ethics of Large Language Models · 2026</span></li><li>The Past of the Future: Différance, the Gift, and the Structure of Economic Uncertainty<span class="m">Economic Uncertainty and Risk: Phenomenology and Feminist Thought · 2026</span></li><li>Agency as Ground, Capacity as Criterion: The Structural Tension in Griffin’s Theory of Human Rights<span class="m">Philosophical Theories of Human Rights · 2026</span></li><li>Is Intuition a Legitimate Ground for Moral Judgment? Redefining Intuition as Perception Against the Evolutionary Debunking Argument<span class="m">Introduction to Normative Ethics · 2026</span></li></ol>
-</div>
-</div>
-<div>
-<h2 class="lab">Languages</h2>
-<p>Korean <span class="mi">native</span><br>English <span class="mi">fluent (C1)</span><br>German <span class="mi">B1, in progress</span></p>
-<h2 class="lab gap">Contact</h2>
-<p><a href="mailto:Hojeong.Lee@edu.ruhr-uni-bochum.de" style="word-break:break-all">Hojeong.Lee@edu.ruhr-uni-bochum.de</a></p>
-<h2 class="lab gap">Off the page</h2>
-<a class="phlink" href="#photography"><img src="images/img-09.jpg" width="1600" height="1067" alt="" loading="lazy" decoding="async"><span>Photography &rarr;</span></a>
-</div>
-</div>
-<footer>Last updated: December 2026</footer>
+<section class="ph">
+<h2>Off the page</h2>
+<p>I&rsquo;ve been taking photographs since 2020 and curated two exhibitions for the Yonsei photography club. <a href="#photography">See the photographs</a></p>
+<a class="strip" href="#photography" aria-label="See the photographs">
+<img src="images/img-09.jpg" alt="" loading="lazy"><img src="images/img-04.jpg" alt="" loading="lazy"><img src="images/img-13.jpg" alt="" loading="lazy"><img src="images/img-11.jpg" alt="" loading="lazy"><img src="images/img-19.jpg" alt="" loading="lazy">
+</a>
+</section>
+<p class="up">Last updated December 2026</p>
 </div>
 
 <div id="photography" hidden>

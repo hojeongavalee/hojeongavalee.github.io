@@ -204,6 +204,13 @@ body{background:var(--bg);zoom:1}
 #photography .seq figure{flex:var(--r) 1 0;width:auto;min-width:0;margin:0;align-self:flex-end}
 #photography .seq .city{font-size:18px;margin:24px 0 8px}
 @media (max-width:700px){#photography .seq .row{flex-direction:column;align-items:stretch}#photography .seq .row.solo{width:100%}#photography .seq figure{flex:none;align-self:stretch}}
+#photography .seq .row,#photography .seq .row.solo{width:100%;justify-content:center}
+#photography .seq figure{flex:none}
+#photography .seq img{height:min(19vw,280px);width:auto;max-width:100%}
+@media (max-width:700px){#photography .seq .row{align-items:center}#photography .seq figure{align-self:center}#photography .seq img{height:calc((100vw - 40px) / 1.5)}}
+#photography .seq img{aspect-ratio:3/2;object-fit:cover}
+#photography .seq img[width="1067"]{aspect-ratio:2/3}
+@media (max-width:700px){#photography .seq img{height:min(calc((100vw - 40px) / 1.5),260px)}}
 </style>
 </head>
 <body>

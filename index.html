@@ -145,7 +145,7 @@ h1,h2,.ph-title{font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI"
 #home .strip img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--rule);filter:grayscale(1);transition:filter .3s}
 #home .strip:hover img,#home .strip:focus-visible img{filter:none}
 #home .ph p.dj{margin:22px 0}
-#home iframe.sc{display:block;width:100%;height:300px;border:0}
+:is(#home,#dj) iframe.sc{display:block;width:100%;height:300px;border:0}
 #home .up{margin:56px 0 0;font-size:14px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){#home .strip img{transition:none}}
 @media (max-width:760px){#home .cols{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:64px}#home .hd{margin-top:56px}#home .strip{grid-template-columns:repeat(3,minmax(0,1fr))}#home .strip img:nth-child(n+4){display:none}#home .ph{margin-top:64px}}
@@ -158,7 +158,7 @@ h1,h2,.ph-title{font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI"
 #home .dj{background:var(--accent);color:var(--bg);padding:clamp(24px,4vw,48px)}
 #home .dj h2{color:var(--bg)}
 #home .dj a{color:var(--bg)}
-#home iframe.sc{height:420px}
+:is(#home,#dj) iframe.sc{height:420px}
 @media (max-width:760px){#home .strip img:nth-child(n+4){display:block}#home .strip img{grid-column:span 2}#home .strip img:nth-child(-n+2){grid-column:1/-1}}
 </style>
 <style id="night">
@@ -172,47 +172,42 @@ body{background:var(--bg);zoom:1}
 #home .works img{position:fixed;right:8vw;top:18vh;width:min(38vw,520px);max-height:64vh;object-fit:cover;opacity:0;pointer-events:none;z-index:5}
 #home .works a:nth-child(even) img{right:auto;left:10vw;top:30vh}
 #home .works a:hover img,#home .works a:focus-visible img{opacity:1}
-#home .txt{max-width:40em;font-size:16px}
-#home .txt h2{font-size:16px;margin:40px 0 8px;color:var(--accent)}
-#home .txt p{margin:0 0 10px}
-#home iframe.sc{height:166px}
+:is(#home,#philosophy,#dj) .txt{max-width:40em;font-size:16px}
+:is(#home,#philosophy,#dj) .txt h2{font-size:16px;margin:40px 0 8px;color:var(--accent)}
+:is(#home,#philosophy,#dj) .txt p{margin:0 0 10px}
+:is(#home,#dj) iframe.sc{height:166px}
 #home footer{margin:56px 0 0;padding:0;border:0}
 @media (hover:none),(max-width:700px){#home .works a{display:block;margin:0 0 28px}#home .works img{position:static;display:block;opacity:1;width:70%;max-height:none;margin-top:8px}}
 .pj{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0 32px 56px;font-size:24px}
 .pjh{margin:0 32px 32px;font-size:clamp(32px,5vw,56px);line-height:1.1}
 @media (max-width:700px){.pj,.pjh{margin-left:20px;margin-right:20px}}
-#home .txt ol{list-style:none;margin:0;padding:0}
-#home .txt li{margin:0 0 20px}
-#home .txt li .t{display:block}
-#home .txt li .c{display:block;margin-top:4px;font-size:13.5px;line-height:1.4;color:var(--muted)}
+:is(#home,#philosophy,#dj) .txt ol{list-style:none;margin:0;padding:0}
+:is(#home,#philosophy,#dj) .txt li{margin:0 0 20px}
+:is(#home,#philosophy,#dj) .txt li .t{display:block}
+:is(#home,#philosophy,#dj) .txt li .c{display:block;margin-top:4px;font-size:13.5px;line-height:1.4;color:var(--muted)}
+#philosophy .txt{padding-bottom:80px}
+#dj .txt{padding-bottom:80px}
+#dj iframe.sc{height:420px}
+#home .txt p.links{display:flex;gap:28px;margin-top:40px}
+#home .txt.two{max-width:none;display:grid;grid-template-columns:minmax(0,36em) minmax(0,20em);justify-content:space-between;gap:48px}
+#home .txt.two aside h2:first-child{margin-top:0}
+@media (max-width:860px){#home .txt.two{grid-template-columns:minmax(0,1fr)}}
+#home .bar{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+#home .bar nav{display:flex;gap:24px;font-size:15px}
+#home .txt.two{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:56px}
+#home .txt.two>div{grid-area:1 / 1 / 2 / 8}
+#home .txt.two>aside{grid-area:2 / 8 / 3 / 13}
+@media (max-width:860px){#home .txt.two>div{grid-column:1 / 13}#home .txt.two>aside{grid-column:4 / 13}}
 </style>
 </head>
 <body>
 <div id="home" class="v2">
-<h1 class="nm">Hojeong Lee</h1>
+<div class="bar"><h1 class="nm">Hojeong Lee</h1><nav><a href="mailto:Hojeong.Lee@edu.ruhr-uni-bochum.de">Email</a><a href="cv.pdf" target="_blank" rel="noopener">CV</a>  <a href="https://www.linkedin.com/in/hojeongavalee" target="_blank" rel="noopener">LinkedIn</a></nav></div>
 <nav class="works" aria-label="Contents"><a href="#philosophy">Philosophy</a> <a href="#photography">Photography<img src="images/img-09.jpg" alt="" loading="lazy"></a> <a href="#dj">DJing</a></nav>
-<div class="txt" id="philosophy">
+<div class="txt">
+<div>
 <p class="in">I study moral and political philosophy at Ruhr University Bochum, where I&rsquo;m an MA student in Ethics &ndash; Economics, Law and Politics. My work is about moral agency: how we judge, feel, and act, and what changes when AI enters the picture.</p><p class="in2">Before Bochum, I studied philosophy at Yonsei University in Seoul (BA, 2024), with an exchange year at UC Santa Barbara. I&rsquo;d also like to bring these questions into policy, especially AI governance and human rights in the digital age.</p>
-<h2>Seminar papers</h2>
-<ol>
-<li><span class="t">Self-Deception in Human&ndash;AI Emotional Relations: What Does the Duty to Seek Truth Require Us to Know?</span><span class="c">Ethics of Large Language Models, 2026</span></li>
-<li><span class="t">The Past of the Future: Diff&eacute;rance, the Gift, and the Structure of Economic Uncertainty</span><span class="c">Economic Uncertainty and Risk: Phenomenology and Feminist Thought, 2026</span></li>
-<li><span class="t">Agency as Ground, Capacity as Criterion: The Structural Tension in Griffin&rsquo;s Theory of Human Rights</span><span class="c">Philosophical Theories of Human Rights, 2026</span></li>
-<li><span class="t">Is Intuition a Legitimate Ground for Moral Judgment? Redefining Intuition as Perception Against the Evolutionary Debunking Argument</span><span class="c">Introduction to Normative Ethics, 2026</span></li>
-</ol>
-
-
-<h2>Interests</h2>
-<p>Philosophy of action, moral responsibility, autonomy and AI, self-deception, human rights, and digital governance.</p>
-<h2>Languages</h2>
-<p>Korean (native), English (C1), German (B1, still learning).</p>
-<h2>Contact</h2>
-<p><a class="em" href="mailto:Hojeong.Lee@edu.ruhr-uni-bochum.de">Hojeong.Lee@edu.ruhr-uni-bochum.de</a></p>
-
-<h2 id="dj">DJing</h2>
-<p>Mostly indie dance, deep tech and minimal, and tech house. <a href="https://soundcloud.com/avahojeonglee" target="_blank" rel="noopener">Listen on SoundCloud</a></p>
-<iframe class="sc" title="Hojeong Lee on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/avahojeonglee&amp;color=%231f5e4a&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"></iframe>
-<p><a href="cv.pdf" target="_blank" rel="noopener">CV</a> &nbsp; <a href="https://www.linkedin.com/in/hojeongavalee" target="_blank" rel="noopener">LinkedIn</a></p>
+</div>
 </div>
 <footer>Last updated January 2027</footer>
 </div>
@@ -244,11 +239,11 @@ body{background:var(--bg);zoom:1}
 <figure class="p r"><img src="images/img-18.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
 <figure class="l"><p class="city">Cologne <span>2025</span></p><img src="images/img-19.jpg" width="1600" height="1067" alt="Cologne, 2025" loading="lazy" decoding="async"></figure>
 <figure class="l r"><p class="city">Bonn <span>2025</span></p><img src="images/img-20.jpg" width="1600" height="1067" alt="Bonn, 2025" loading="lazy" decoding="async"></figure>
-<figure class="l"><p class="city">London <span>2026</span></p><img src="images/img-21.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-22.jpg" width="1600" height="1067" alt="London, 2026" loading="lazy" decoding="async"></figure>
-<figure class="l"><img src="images/img-23.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-24.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
-<figure class="l"><img src="images/img-25.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure class="l"><p class="city">London <span>2026</span></p><img src="images/img-24.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure class="l r"><img src="images/img-25.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure class="l"><img src="images/img-22.jpg" width="1600" height="1067" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure class="l r"><img src="images/img-23.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure class="l"><img src="images/img-21.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
 </div>
 <h2 class="pjh" id="room">My room</h2>
 <!-- 사진 추가: 아래 <p>를 지우고 <div class="seq"><figure class="l"><img src="images/room-01.jpg" alt="My room"></figure></div> -->
@@ -270,9 +265,35 @@ body{background:var(--bg);zoom:1}
 </div>
 <footer>© 2026 Hojeong Lee. All rights reserved.</footer>
 </div>
+<div id="philosophy" hidden>
+<div class="top pad"><a href="#">Hojeong Lee</a><a href="#">Back</a></div>
+<h1 class="ph-title">Philosophy</h1>
+<div class="txt pad">
+<h2>Seminar papers</h2>
+<ol>
+<li><span class="t">Self-Deception in Human&ndash;AI Emotional Relations: What Does the Duty to Seek Truth Require Us to Know?</span><span class="c">Ethics of Large Language Models, 2026</span></li>
+<li><span class="t">The Past of the Future: Diff&eacute;rance, the Gift, and the Structure of Economic Uncertainty</span><span class="c">Economic Uncertainty and Risk: Phenomenology and Feminist Thought, 2026</span></li>
+<li><span class="t">Agency as Ground, Capacity as Criterion: The Structural Tension in Griffin&rsquo;s Theory of Human Rights</span><span class="c">Philosophical Theories of Human Rights, 2026</span></li>
+<li><span class="t">Is Intuition a Legitimate Ground for Moral Judgment? Redefining Intuition as Perception Against the Evolutionary Debunking Argument</span><span class="c">Introduction to Normative Ethics, 2026</span></li>
+</ol>
+
+
+<h2>Interests</h2>
+<p>Philosophy of action, moral responsibility, autonomy and AI, self-deception, human rights, and digital governance.</p>
+</div>
+<footer>© 2027 Hojeong Lee. All rights reserved.</footer>
+</div>
+<div id="dj" hidden>
+<div class="top pad"><a href="#">Hojeong Lee</a><a href="#">Back</a></div>
+<h1 class="ph-title">DJing</h1>
+<div class="txt pad">
+<p>Mostly indie dance, deep tech and minimal, and tech house. <a href="https://soundcloud.com/avahojeonglee" target="_blank" rel="noopener">Listen on SoundCloud</a></p>
+<iframe class="sc" title="Hojeong Lee on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/avahojeonglee&amp;color=%231f5e4a&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"></iframe></div>
+<footer>© 2027 Hojeong Lee. All rights reserved.</footer>
+</div>
 <script>
-(function(){var v={'#photography':['photography','Photography | Hojeong Lee'],'#street':['photography','Photography | Hojeong Lee'],'#room':['photography','Photography | Hojeong Lee'],'#exhibitions':['photography','Photography | Hojeong Lee']};
-function r(){var cur=v[location.hash]||['home','Hojeong Lee | Moral & Political Philosophy'];['home','photography'].forEach(function(id){document.getElementById(id).hidden=id!==cur[0];});document.title=cur[1];var t=/^#(dj|philosophy|street|room|exhibitions)$/.test(location.hash)&&document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView();else window.scrollTo(0,0);}
+(function(){var v={'#photography':['photography','Photography | Hojeong Lee'],'#philosophy':['philosophy','Philosophy | Hojeong Lee'],'#dj':['dj','DJing | Hojeong Lee'],'#street':['photography','Photography | Hojeong Lee'],'#room':['photography','Photography | Hojeong Lee'],'#exhibitions':['photography','Photography | Hojeong Lee']};
+function r(){var cur=v[location.hash]||['home','Hojeong Lee | Moral & Political Philosophy'];['home','photography','philosophy','dj'].forEach(function(id){document.getElementById(id).hidden=id!==cur[0];});document.title=cur[1];var t=/^#(street|room|exhibitions)$/.test(location.hash)&&document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView();else window.scrollTo(0,0);}
 window.addEventListener('hashchange',r);r();})();
 </script>
 </body>

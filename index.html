@@ -212,6 +212,13 @@ body{background:var(--bg);zoom:1}
 #photography .seq img[width="1067"]{aspect-ratio:2/3}
 @media (max-width:700px){#photography .seq img{height:min(calc((100vw - 40px) / 1.5),260px)}}
 #dj .txt a[href*="soundcloud.com/avahojeonglee"]{display:table;white-space:nowrap;margin-top:8px}
+@media (min-width:701px){
+#photography .seq{max-width:none;width:auto;margin-left:0;margin-right:0;padding-left:1.5vw;padding-right:1.5vw;gap:32px}
+#photography .seq img{height:min(20.5vw,460px)}
+#photography .seq .row:nth-child(even){justify-content:flex-end}
+#photography .seq .row:nth-child(odd){justify-content:flex-start}
+#photography .seq .row.solo{justify-content:center}
+}
 </style>
 </head>
 <body>

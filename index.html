@@ -198,6 +198,11 @@ body{background:var(--bg);zoom:1}
 #home .txt.two>div{grid-area:1 / 1 / 2 / 8}
 #home .txt.two>aside{grid-area:2 / 8 / 3 / 13}
 @media (max-width:860px){#home .txt.two>div{grid-column:1 / 13}#home .txt.two>aside{grid-column:4 / 13}}
+#photography .seq{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-end;gap:28px 12px}
+#photography .seq figure{flex:var(--r) 1 calc(var(--r) * 320px);width:auto;min-width:0;margin:0;align-self:flex-end}
+#photography .seq::after{content:"";flex:3 1 0}
+#photography .seq .city{font-size:18px;margin:0 0 8px}
+@media (max-width:700px){#photography .seq{gap:20px 8px}#photography .seq figure{flex-basis:calc(var(--r) * 150px)}}
 </style>
 </head>
 <body>
@@ -219,31 +224,31 @@ body{background:var(--bg);zoom:1}
 <nav class="pj"><a href="#street">Street</a><a href="#room">My room</a><a href="#exhibitions">Exhibitions</a></nav>
 <h2 class="pjh" id="street">Street</h2>
 <div class="seq">
-<figure class="l"><p class="city">Los Angeles <span>2022</span></p><img src="images/img-01.jpg" width="1600" height="1067" alt="Los Angeles, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-02.jpg" width="1600" height="1067" alt="Los Angeles, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l"><img src="images/img-03.jpg" width="1600" height="1067" alt="Los Angeles, 2022" loading="lazy" decoding="async"></figure>
-<figure class="p r"><p class="city">New Orleans <span>2022</span></p><img src="images/img-04.jpg" width="1067" height="1600" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
-<figure class="p"><img src="images/img-05.jpg" width="1067" height="1600" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-06.jpg" width="1600" height="1067" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l"><img src="images/img-07.jpg" width="1600" height="1067" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-08.jpg" width="1600" height="1067" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l"><p class="city">Key West <span>2022</span></p><img src="images/img-09.jpg" width="1600" height="1067" alt="Key West, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-10.jpg" width="1600" height="1067" alt="Key West, 2022" loading="lazy" decoding="async"></figure>
-<figure class="p"><p class="city">Miami <span>2022</span></p><img src="images/img-11.jpg" width="1067" height="1600" alt="Miami, 2022" loading="lazy" decoding="async"></figure>
-<figure class="p r"><img src="images/img-12.jpg" width="1067" height="1600" alt="Miami, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l"><p class="city">New York <span>2022</span></p><img src="images/img-13.jpg" width="1600" height="1067" alt="New York, 2022" loading="lazy" decoding="async"></figure>
-<figure class="p r"><img src="images/img-14.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
-<figure class="p"><img src="images/img-15.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-16.jpg" width="1600" height="1067" alt="New York, 2022" loading="lazy" decoding="async"></figure>
-<figure class="p"><img src="images/img-17.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
-<figure class="p r"><img src="images/img-18.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
-<figure class="l"><p class="city">Cologne <span>2025</span></p><img src="images/img-19.jpg" width="1600" height="1067" alt="Cologne, 2025" loading="lazy" decoding="async"></figure>
-<figure class="l r"><p class="city">Bonn <span>2025</span></p><img src="images/img-20.jpg" width="1600" height="1067" alt="Bonn, 2025" loading="lazy" decoding="async"></figure>
-<figure class="l"><p class="city">London <span>2026</span></p><img src="images/img-24.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-25.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
-<figure class="l"><img src="images/img-22.jpg" width="1600" height="1067" alt="London, 2026" loading="lazy" decoding="async"></figure>
-<figure class="l r"><img src="images/img-23.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
-<figure class="l"><img src="images/img-21.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><p class="city">Los Angeles <span>2022</span></p><img src="images/img-01.jpg" width="1600" height="1067" alt="Los Angeles, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><img src="images/img-02.jpg" width="1600" height="1067" alt="Los Angeles, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><img src="images/img-03.jpg" width="1600" height="1067" alt="Los Angeles, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:0.667"><p class="city">New Orleans <span>2022</span></p><img src="images/img-04.jpg" width="1067" height="1600" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:0.667"><img src="images/img-05.jpg" width="1067" height="1600" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><img src="images/img-06.jpg" width="1600" height="1067" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><img src="images/img-07.jpg" width="1600" height="1067" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><img src="images/img-08.jpg" width="1600" height="1067" alt="New Orleans, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><p class="city">Key West <span>2022</span></p><img src="images/img-09.jpg" width="1600" height="1067" alt="Key West, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><img src="images/img-10.jpg" width="1600" height="1067" alt="Key West, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:0.667"><p class="city">Miami <span>2022</span></p><img src="images/img-11.jpg" width="1067" height="1600" alt="Miami, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:0.667"><img src="images/img-12.jpg" width="1067" height="1600" alt="Miami, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><p class="city">New York <span>2022</span></p><img src="images/img-13.jpg" width="1600" height="1067" alt="New York, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:0.667"><img src="images/img-14.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:0.667"><img src="images/img-15.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><img src="images/img-16.jpg" width="1600" height="1067" alt="New York, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:0.667"><img src="images/img-17.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:0.667"><img src="images/img-18.jpg" width="1067" height="1600" alt="New York, 2022" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><p class="city">Cologne <span>2025</span></p><img src="images/img-19.jpg" width="1600" height="1067" alt="Cologne, 2025" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><p class="city">Bonn <span>2025</span></p><img src="images/img-20.jpg" width="1600" height="1067" alt="Bonn, 2025" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.501"><p class="city">London <span>2026</span></p><img src="images/img-24.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.501"><img src="images/img-25.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.500"><img src="images/img-22.jpg" width="1600" height="1067" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.501"><img src="images/img-23.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
+<figure style="--r:1.501"><img src="images/img-21.jpg" width="1600" height="1066" alt="London, 2026" loading="lazy" decoding="async"></figure>
 </div>
 <h2 class="pjh" id="room">My room</h2>
 <!-- 사진 추가: 아래 <p>를 지우고 <div class="seq"><figure class="l"><img src="images/room-01.jpg" alt="My room"></figure></div> -->
